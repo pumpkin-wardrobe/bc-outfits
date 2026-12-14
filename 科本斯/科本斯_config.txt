@@ -3,8 +3,8 @@
   "version": 7,
   "textures": [
     {
-      "Alias": "Gemini_Generated_Image (27)",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E7%A7%91%E6%9C%AC%E6%96%AF/01_Gemini_Generated_Image_(27)_1797244800683.png",
+      "Alias": "watermarked_img_967590591401448729",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E7%A7%91%E6%9C%AC%E6%96%AF/01_watermarked_img_967590591401448729_1797245710571.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -28,16 +28,8 @@
   "hideHead": false,
   "hideBodyUpper": false,
   "hideBodyLower": false,
-  "hideClothing": true,
+  "hideClothing": false,
   "hideItems": false,
   "hideOnlyWhenReady": false,
-  "hideOverrides": {
-    "HairFront": true,
-    "HairBack": true,
-    "新前发_Luzi": true,
-    "新后发_Luzi": true,
-    "额外头发_Luzi": true,
-    "新前发_Luzi_stack": true,
-    "新后发_Luzi_stack": true
-  }
+  "hideOverrides": {}
 }
