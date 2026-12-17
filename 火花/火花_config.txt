@@ -3,8 +3,8 @@
   "version": 7,
   "textures": [
     {
-      "Alias": "前发",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E7%81%AB%E8%8A%B1/01_%E5%89%8D%E5%8F%91_1797473874558.png",
+      "Alias": "眼睛",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E7%81%AB%E8%8A%B1/01_%E7%9C%BC%E7%9D%9B_1797477797847.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -20,7 +20,7 @@
     }
   ],
   "overridePriority": {
-    "Layer1": 53
+    "Layer1": 28
   },
   "hideEmoticon": false,
   "hideCosplay": false,
