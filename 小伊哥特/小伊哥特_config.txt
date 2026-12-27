@@ -4,7 +4,7 @@
   "textures": [
     {
       "Alias": "背景",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/01_%E8%83%8C%E6%99%AF_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/01_%E8%83%8C%E6%99%AF_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -20,7 +20,7 @@
     },
     {
       "Alias": "后发",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/02_%E5%90%8E%E5%8F%91_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/02_%E5%90%8E%E5%8F%91_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -36,7 +36,7 @@
     },
     {
       "Alias": "开腿裤子",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -49,7 +49,7 @@
       "MirrorV": false,
       "PoseSettings": {
         "BaseUpper+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -62,7 +62,7 @@
           "enabled": true
         },
         "BaseUpper+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -75,7 +75,7 @@
           "enabled": true
         },
         "BaseUpper+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -88,7 +88,7 @@
           "enabled": true
         },
         "BaseUpper+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -101,7 +101,7 @@
           "enabled": true
         },
         "BackBoxTie+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -114,7 +114,7 @@
           "enabled": true
         },
         "BackBoxTie+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -127,7 +127,7 @@
           "enabled": true
         },
         "BackBoxTie+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -140,7 +140,7 @@
           "enabled": true
         },
         "BackCuffs+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -153,7 +153,7 @@
           "enabled": true
         },
         "BackCuffs+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -166,7 +166,7 @@
           "enabled": true
         },
         "BackCuffs+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -179,7 +179,7 @@
           "enabled": true
         },
         "BackElbowTouch+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -192,7 +192,7 @@
           "enabled": true
         },
         "BackElbowTouch+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -205,7 +205,7 @@
           "enabled": true
         },
         "BackElbowTouch+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -218,7 +218,7 @@
           "enabled": true
         },
         "OverTheHead+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -231,7 +231,7 @@
           "enabled": true
         },
         "OverTheHead+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -244,7 +244,7 @@
           "enabled": true
         },
         "OverTheHead+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -257,7 +257,7 @@
           "enabled": true
         },
         "Yoked+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -270,7 +270,7 @@
           "enabled": true
         },
         "Yoked+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -283,7 +283,7 @@
           "enabled": true
         },
         "Yoked+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -296,7 +296,7 @@
           "enabled": true
         },
         "AllFours+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -309,7 +309,7 @@
           "enabled": true
         },
         "AllFours+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -322,7 +322,7 @@
           "enabled": true
         },
         "AllFours+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -335,7 +335,7 @@
           "enabled": true
         },
         "AllFours+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -348,7 +348,7 @@
           "enabled": true
         },
         "AllFours+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -361,7 +361,7 @@
           "enabled": true
         },
         "Hogtied+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -374,7 +374,7 @@
           "enabled": true
         },
         "Hogtied+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -387,7 +387,7 @@
           "enabled": true
         },
         "Hogtied+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -400,7 +400,7 @@
           "enabled": true
         },
         "Hogtied+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -413,7 +413,7 @@
           "enabled": true
         },
         "Hogtied+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/03_%E5%BC%80%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -430,7 +430,7 @@
     },
     {
       "Alias": "闭腿裤子",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -443,7 +443,7 @@
       "MirrorV": false,
       "PoseSettings": {
         "BaseUpper+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -456,7 +456,7 @@
           "enabled": true
         },
         "BaseUpper+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -469,7 +469,7 @@
           "enabled": true
         },
         "BaseUpper+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -482,7 +482,7 @@
           "enabled": true
         },
         "BaseUpper+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -495,7 +495,7 @@
           "enabled": true
         },
         "BackBoxTie+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -508,7 +508,7 @@
           "enabled": true
         },
         "BackBoxTie+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -521,7 +521,7 @@
           "enabled": true
         },
         "BackBoxTie+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -534,7 +534,7 @@
           "enabled": true
         },
         "BackBoxTie+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -547,7 +547,7 @@
           "enabled": true
         },
         "BackCuffs+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -560,7 +560,7 @@
           "enabled": true
         },
         "BackCuffs+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -573,7 +573,7 @@
           "enabled": true
         },
         "BackCuffs+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -586,7 +586,7 @@
           "enabled": true
         },
         "BackCuffs+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -599,7 +599,7 @@
           "enabled": true
         },
         "BackElbowTouch+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -612,7 +612,7 @@
           "enabled": true
         },
         "BackElbowTouch+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -625,7 +625,7 @@
           "enabled": true
         },
         "BackElbowTouch+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -638,7 +638,7 @@
           "enabled": true
         },
         "BackElbowTouch+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -651,7 +651,7 @@
           "enabled": true
         },
         "OverTheHead+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -664,7 +664,7 @@
           "enabled": true
         },
         "OverTheHead+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -677,7 +677,7 @@
           "enabled": true
         },
         "OverTheHead+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -690,7 +690,7 @@
           "enabled": true
         },
         "OverTheHead+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -703,7 +703,7 @@
           "enabled": true
         },
         "Yoked+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -716,7 +716,7 @@
           "enabled": true
         },
         "Yoked+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -729,7 +729,7 @@
           "enabled": true
         },
         "Yoked+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -742,7 +742,7 @@
           "enabled": true
         },
         "Yoked+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -755,7 +755,7 @@
           "enabled": true
         },
         "AllFours+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -768,7 +768,7 @@
           "enabled": true
         },
         "AllFours+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -781,7 +781,7 @@
           "enabled": true
         },
         "AllFours+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -794,7 +794,7 @@
           "enabled": true
         },
         "AllFours+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -807,7 +807,7 @@
           "enabled": true
         },
         "AllFours+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -820,7 +820,7 @@
           "enabled": true
         },
         "Hogtied+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -833,7 +833,7 @@
           "enabled": true
         },
         "Hogtied+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -846,7 +846,7 @@
           "enabled": true
         },
         "Hogtied+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -859,7 +859,7 @@
           "enabled": true
         },
         "Hogtied+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -872,7 +872,7 @@
           "enabled": true
         },
         "Hogtied+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/04_%E9%97%AD%E8%85%BF%E8%A3%A4%E5%AD%90_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -889,7 +889,7 @@
     },
     {
       "Alias": "跪姿下装",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -902,7 +902,7 @@
       "MirrorV": false,
       "PoseSettings": {
         "BaseUpper+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -915,7 +915,7 @@
           "enabled": true
         },
         "BaseUpper+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -928,7 +928,7 @@
           "enabled": true
         },
         "BaseUpper+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -941,7 +941,7 @@
           "enabled": true
         },
         "BaseUpper+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -954,7 +954,7 @@
           "enabled": true
         },
         "BackBoxTie+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -967,7 +967,7 @@
           "enabled": true
         },
         "BackBoxTie+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -980,7 +980,7 @@
           "enabled": true
         },
         "BackBoxTie+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -993,7 +993,7 @@
           "enabled": true
         },
         "BackBoxTie+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1006,7 +1006,7 @@
           "enabled": true
         },
         "BackCuffs+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1019,7 +1019,7 @@
           "enabled": true
         },
         "BackCuffs+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1032,7 +1032,7 @@
           "enabled": true
         },
         "BackCuffs+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1045,7 +1045,7 @@
           "enabled": true
         },
         "BackCuffs+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1058,7 +1058,7 @@
           "enabled": true
         },
         "BackElbowTouch+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1071,7 +1071,7 @@
           "enabled": true
         },
         "BackElbowTouch+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1084,7 +1084,7 @@
           "enabled": true
         },
         "BackElbowTouch+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1097,7 +1097,7 @@
           "enabled": true
         },
         "BackElbowTouch+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1110,7 +1110,7 @@
           "enabled": true
         },
         "OverTheHead+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1123,7 +1123,7 @@
           "enabled": true
         },
         "OverTheHead+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1136,7 +1136,7 @@
           "enabled": true
         },
         "OverTheHead+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1149,7 +1149,7 @@
           "enabled": true
         },
         "OverTheHead+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1162,7 +1162,7 @@
           "enabled": true
         },
         "Yoked+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1175,7 +1175,7 @@
           "enabled": true
         },
         "Yoked+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1188,7 +1188,7 @@
           "enabled": true
         },
         "Yoked+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1201,7 +1201,7 @@
           "enabled": true
         },
         "Yoked+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1214,7 +1214,7 @@
           "enabled": true
         },
         "AllFours+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1227,7 +1227,7 @@
           "enabled": true
         },
         "AllFours+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1240,7 +1240,7 @@
           "enabled": true
         },
         "AllFours+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1253,7 +1253,7 @@
           "enabled": true
         },
         "AllFours+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1266,7 +1266,7 @@
           "enabled": true
         },
         "AllFours+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1279,7 +1279,7 @@
           "enabled": true
         },
         "Hogtied+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1292,7 +1292,7 @@
           "enabled": true
         },
         "Hogtied+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1305,7 +1305,7 @@
           "enabled": true
         },
         "Hogtied+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1318,7 +1318,7 @@
           "enabled": true
         },
         "Hogtied+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1331,7 +1331,7 @@
           "enabled": true
         },
         "Hogtied+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/05_%E8%B7%AA%E5%A7%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1348,7 +1348,7 @@
     },
     {
       "Alias": "跪姿开腿下装",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -1361,7 +1361,7 @@
       "MirrorV": false,
       "PoseSettings": {
         "BaseUpper+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1374,7 +1374,7 @@
           "enabled": true
         },
         "BaseUpper+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1387,7 +1387,7 @@
           "enabled": true
         },
         "BaseUpper+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1400,7 +1400,7 @@
           "enabled": true
         },
         "BaseUpper+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1413,7 +1413,7 @@
           "enabled": true
         },
         "BackBoxTie+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1426,7 +1426,7 @@
           "enabled": true
         },
         "BackBoxTie+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1439,7 +1439,7 @@
           "enabled": true
         },
         "BackBoxTie+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1452,7 +1452,7 @@
           "enabled": true
         },
         "BackBoxTie+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1465,7 +1465,7 @@
           "enabled": true
         },
         "BackCuffs+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1478,7 +1478,7 @@
           "enabled": true
         },
         "BackCuffs+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1491,7 +1491,7 @@
           "enabled": true
         },
         "BackCuffs+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1504,7 +1504,7 @@
           "enabled": true
         },
         "BackCuffs+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1517,7 +1517,7 @@
           "enabled": true
         },
         "BackElbowTouch+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1530,7 +1530,7 @@
           "enabled": true
         },
         "BackElbowTouch+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1543,7 +1543,7 @@
           "enabled": true
         },
         "BackElbowTouch+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1556,7 +1556,7 @@
           "enabled": true
         },
         "BackElbowTouch+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1569,7 +1569,7 @@
           "enabled": true
         },
         "OverTheHead+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1582,7 +1582,7 @@
           "enabled": true
         },
         "OverTheHead+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1595,7 +1595,7 @@
           "enabled": true
         },
         "OverTheHead+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1608,7 +1608,7 @@
           "enabled": true
         },
         "OverTheHead+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1621,7 +1621,7 @@
           "enabled": true
         },
         "Yoked+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1634,7 +1634,7 @@
           "enabled": true
         },
         "Yoked+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1647,7 +1647,7 @@
           "enabled": true
         },
         "Yoked+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1660,7 +1660,7 @@
           "enabled": true
         },
         "Yoked+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1673,7 +1673,7 @@
           "enabled": true
         },
         "AllFours+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1686,7 +1686,7 @@
           "enabled": true
         },
         "AllFours+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1699,7 +1699,7 @@
           "enabled": true
         },
         "AllFours+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1712,7 +1712,7 @@
           "enabled": true
         },
         "AllFours+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1725,7 +1725,7 @@
           "enabled": true
         },
         "AllFours+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1738,7 +1738,7 @@
           "enabled": true
         },
         "Hogtied+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1751,7 +1751,7 @@
           "enabled": true
         },
         "Hogtied+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1764,7 +1764,7 @@
           "enabled": true
         },
         "Hogtied+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1777,7 +1777,7 @@
           "enabled": true
         },
         "Hogtied+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1790,7 +1790,7 @@
           "enabled": true
         },
         "Hogtied+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/06_%E8%B7%AA%E5%A7%BF%E5%BC%80%E8%85%BF%E4%B8%8B%E8%A3%85_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1807,7 +1807,7 @@
     },
     {
       "Alias": "高举手",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -1820,7 +1820,7 @@
       "MirrorV": false,
       "PoseSettings": {
         "BaseUpper+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1833,7 +1833,7 @@
           "enabled": true
         },
         "BaseUpper+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1846,7 +1846,7 @@
           "enabled": true
         },
         "BaseUpper+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1859,7 +1859,7 @@
           "enabled": true
         },
         "BaseUpper+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1872,7 +1872,7 @@
           "enabled": true
         },
         "BaseUpper+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1885,7 +1885,7 @@
           "enabled": true
         },
         "BackBoxTie+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1898,7 +1898,7 @@
           "enabled": true
         },
         "BackBoxTie+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1911,7 +1911,7 @@
           "enabled": true
         },
         "BackBoxTie+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1924,7 +1924,7 @@
           "enabled": true
         },
         "BackBoxTie+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1937,7 +1937,7 @@
           "enabled": true
         },
         "BackBoxTie+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1950,7 +1950,7 @@
           "enabled": true
         },
         "BackCuffs+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1963,7 +1963,7 @@
           "enabled": true
         },
         "BackCuffs+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1976,7 +1976,7 @@
           "enabled": true
         },
         "BackCuffs+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -1989,7 +1989,7 @@
           "enabled": true
         },
         "BackCuffs+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2002,7 +2002,7 @@
           "enabled": true
         },
         "BackCuffs+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2015,7 +2015,7 @@
           "enabled": true
         },
         "BackElbowTouch+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2028,7 +2028,7 @@
           "enabled": true
         },
         "BackElbowTouch+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2041,7 +2041,7 @@
           "enabled": true
         },
         "BackElbowTouch+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2054,7 +2054,7 @@
           "enabled": true
         },
         "BackElbowTouch+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2067,7 +2067,7 @@
           "enabled": true
         },
         "BackElbowTouch+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2080,7 +2080,7 @@
           "enabled": true
         },
         "OverTheHead+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2093,7 +2093,7 @@
           "enabled": true
         },
         "Yoked+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2106,7 +2106,7 @@
           "enabled": true
         },
         "Yoked+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2119,7 +2119,7 @@
           "enabled": true
         },
         "Yoked+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2132,7 +2132,7 @@
           "enabled": true
         },
         "Yoked+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2145,7 +2145,7 @@
           "enabled": true
         },
         "Yoked+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2158,7 +2158,7 @@
           "enabled": true
         },
         "AllFours+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2171,7 +2171,7 @@
           "enabled": true
         },
         "AllFours+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2184,7 +2184,7 @@
           "enabled": true
         },
         "AllFours+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2197,7 +2197,7 @@
           "enabled": true
         },
         "AllFours+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2210,7 +2210,7 @@
           "enabled": true
         },
         "AllFours+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2223,7 +2223,7 @@
           "enabled": true
         },
         "Hogtied+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2236,7 +2236,7 @@
           "enabled": true
         },
         "Hogtied+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2249,7 +2249,7 @@
           "enabled": true
         },
         "Hogtied+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2262,7 +2262,7 @@
           "enabled": true
         },
         "Hogtied+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2275,7 +2275,440 @@
           "enabled": true
         },
         "Hogtied+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/07_%E9%AB%98%E4%B8%BE%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        }
+      },
+      "RemoveBackground": false
+    },
+    {
+      "Alias": "背手",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+      "OffsetX": -375,
+      "OffsetY": -975,
+      "ScaleX": 100,
+      "ScaleY": 100,
+      "ScaleLocked": true,
+      "Rotation": 0,
+      "Visible": true,
+      "Opacity": 100,
+      "MirrorH": false,
+      "MirrorV": false,
+      "PoseSettings": {
+        "BaseUpper+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BaseUpper+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BaseUpper+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BaseUpper+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BaseUpper+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackBoxTie+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackElbowTouch+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E8%83%8C%E6%89%8B_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2292,7 +2725,7 @@
     },
     {
       "Alias": "平举",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -2305,7 +2738,7 @@
       "MirrorV": false,
       "PoseSettings": {
         "BaseUpper+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2318,7 +2751,7 @@
           "enabled": true
         },
         "BaseUpper+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2331,7 +2764,7 @@
           "enabled": true
         },
         "BaseUpper+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2344,7 +2777,7 @@
           "enabled": true
         },
         "BaseUpper+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2357,7 +2790,7 @@
           "enabled": true
         },
         "BaseUpper+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2370,7 +2803,7 @@
           "enabled": true
         },
         "BackBoxTie+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2383,7 +2816,7 @@
           "enabled": true
         },
         "BackBoxTie+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2396,7 +2829,7 @@
           "enabled": true
         },
         "BackBoxTie+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2409,7 +2842,7 @@
           "enabled": true
         },
         "BackBoxTie+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2422,7 +2855,7 @@
           "enabled": true
         },
         "BackBoxTie+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2435,7 +2868,7 @@
           "enabled": true
         },
         "BackCuffs+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2448,7 +2881,7 @@
           "enabled": true
         },
         "BackCuffs+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2461,7 +2894,7 @@
           "enabled": true
         },
         "BackCuffs+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2474,7 +2907,7 @@
           "enabled": true
         },
         "BackCuffs+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2487,7 +2920,7 @@
           "enabled": true
         },
         "BackCuffs+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2500,7 +2933,7 @@
           "enabled": true
         },
         "BackElbowTouch+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2513,7 +2946,7 @@
           "enabled": true
         },
         "BackElbowTouch+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2526,7 +2959,7 @@
           "enabled": true
         },
         "BackElbowTouch+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2539,7 +2972,7 @@
           "enabled": true
         },
         "BackElbowTouch+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2552,7 +2985,7 @@
           "enabled": true
         },
         "BackElbowTouch+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2565,7 +2998,7 @@
           "enabled": true
         },
         "OverTheHead+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2578,7 +3011,7 @@
           "enabled": true
         },
         "OverTheHead+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2591,7 +3024,7 @@
           "enabled": true
         },
         "OverTheHead+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2604,7 +3037,7 @@
           "enabled": true
         },
         "OverTheHead+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2617,7 +3050,7 @@
           "enabled": true
         },
         "OverTheHead+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2630,7 +3063,7 @@
           "enabled": true
         },
         "Yoked+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2643,7 +3076,7 @@
           "enabled": true
         },
         "AllFours+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2656,7 +3089,7 @@
           "enabled": true
         },
         "AllFours+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2669,7 +3102,7 @@
           "enabled": true
         },
         "AllFours+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2682,7 +3115,7 @@
           "enabled": true
         },
         "AllFours+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2695,7 +3128,7 @@
           "enabled": true
         },
         "AllFours+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2708,7 +3141,7 @@
           "enabled": true
         },
         "Hogtied+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2721,7 +3154,7 @@
           "enabled": true
         },
         "Hogtied+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2734,7 +3167,7 @@
           "enabled": true
         },
         "Hogtied+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2747,7 +3180,7 @@
           "enabled": true
         },
         "Hogtied+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2760,7 +3193,505 @@
           "enabled": true
         },
         "Hogtied+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/08_%E5%B9%B3%E4%B8%BE_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%B9%B3%E4%B8%BE_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        }
+      },
+      "RemoveBackground": false
+    },
+    {
+      "Alias": "默认",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+      "OffsetX": -375,
+      "OffsetY": -975,
+      "ScaleX": 100,
+      "ScaleY": 100,
+      "ScaleLocked": true,
+      "Rotation": 0,
+      "Visible": true,
+      "Opacity": 100,
+      "MirrorH": false,
+      "MirrorV": false,
+      "PoseSettings": {
+        "BaseUpper+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 100,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BaseUpper+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackBoxTie+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackBoxTie+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackBoxTie+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackBoxTie+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackBoxTie+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackCuffs+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackElbowTouch+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackElbowTouch+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackElbowTouch+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackElbowTouch+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "BackElbowTouch+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "OverTheHead+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Yoked+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "AllFours+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+BaseLower": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+Kneel": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+KneelingSpread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+LegsClosed": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
+          "OffsetX": -375,
+          "OffsetY": -975,
+          "ScaleX": 100,
+          "ScaleY": 100,
+          "Rotation": 0,
+          "Opacity": 0,
+          "MirrorH": false,
+          "MirrorV": false,
+          "ScaleLocked": true,
+          "enabled": true
+        },
+        "Hogtied+Spread": {
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E9%BB%98%E8%AE%A4_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2777,7 +3708,7 @@
     },
     {
       "Alias": "头部",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/09_%E5%A4%B4%E9%83%A8_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/11_%E5%A4%B4%E9%83%A8_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -2793,7 +3724,7 @@
     },
     {
       "Alias": "前发",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/10_%E5%89%8D%E5%8F%91_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E5%89%8D%E5%8F%91_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -2809,7 +3740,7 @@
     },
     {
       "Alias": "前景",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/11_%E5%89%8D%E6%99%AF_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/13_%E5%89%8D%E6%99%AF_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -2825,7 +3756,7 @@
     },
     {
       "Alias": "特殊姿势",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -2838,7 +3769,7 @@
       "MirrorV": false,
       "PoseSettings": {
         "BaseUpper+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2851,7 +3782,7 @@
           "enabled": true
         },
         "BaseUpper+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2864,7 +3795,7 @@
           "enabled": true
         },
         "BaseUpper+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2877,7 +3808,7 @@
           "enabled": true
         },
         "BaseUpper+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2890,7 +3821,7 @@
           "enabled": true
         },
         "BaseUpper+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2903,7 +3834,7 @@
           "enabled": true
         },
         "BackBoxTie+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2916,7 +3847,7 @@
           "enabled": true
         },
         "BackBoxTie+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2929,7 +3860,7 @@
           "enabled": true
         },
         "BackBoxTie+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2942,7 +3873,7 @@
           "enabled": true
         },
         "BackBoxTie+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2955,7 +3886,7 @@
           "enabled": true
         },
         "BackBoxTie+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2968,7 +3899,7 @@
           "enabled": true
         },
         "BackCuffs+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2981,7 +3912,7 @@
           "enabled": true
         },
         "BackCuffs+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -2994,7 +3925,7 @@
           "enabled": true
         },
         "BackCuffs+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3007,7 +3938,7 @@
           "enabled": true
         },
         "BackCuffs+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3020,7 +3951,7 @@
           "enabled": true
         },
         "BackElbowTouch+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3033,7 +3964,7 @@
           "enabled": true
         },
         "BackElbowTouch+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3046,7 +3977,7 @@
           "enabled": true
         },
         "OverTheHead+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3059,7 +3990,7 @@
           "enabled": true
         },
         "OverTheHead+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3072,7 +4003,7 @@
           "enabled": true
         },
         "OverTheHead+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3085,7 +4016,7 @@
           "enabled": true
         },
         "OverTheHead+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3098,7 +4029,7 @@
           "enabled": true
         },
         "OverTheHead+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3111,7 +4042,7 @@
           "enabled": true
         },
         "Yoked+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3124,7 +4055,7 @@
           "enabled": true
         },
         "Yoked+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3137,7 +4068,7 @@
           "enabled": true
         },
         "Yoked+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3150,7 +4081,7 @@
           "enabled": true
         },
         "Yoked+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3163,7 +4094,7 @@
           "enabled": true
         },
         "Yoked+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3176,7 +4107,7 @@
           "enabled": true
         },
         "AllFours+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3189,7 +4120,7 @@
           "enabled": true
         },
         "AllFours+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3202,7 +4133,7 @@
           "enabled": true
         },
         "AllFours+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3215,7 +4146,7 @@
           "enabled": true
         },
         "AllFours+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3228,7 +4159,7 @@
           "enabled": true
         },
         "AllFours+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3241,7 +4172,7 @@
           "enabled": true
         },
         "Hogtied+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3254,7 +4185,7 @@
           "enabled": true
         },
         "Hogtied+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3267,7 +4198,7 @@
           "enabled": true
         },
         "Hogtied+KneelingSpread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3280,7 +4211,7 @@
           "enabled": true
         },
         "Hogtied+LegsClosed": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3293,7 +4224,7 @@
           "enabled": true
         },
         "Hogtied+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3306,7 +4237,7 @@
           "enabled": true
         },
         "BackElbowTouch+Spread": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3319,7 +4250,7 @@
           "enabled": true
         },
         "BackElbowTouch+Kneel": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3332,7 +4263,7 @@
           "enabled": true
         },
         "BackElbowTouch+BaseLower": {
-          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/12_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798341843263.png",
+          "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E5%B0%8F%E4%BC%8A%E5%93%A5%E7%89%B9/14_%E7%89%B9%E6%AE%8A%E5%A7%BF%E5%8A%BF_1798342010547.png",
           "OffsetX": -375,
           "OffsetY": -975,
           "ScaleX": 100,
@@ -3356,11 +4287,13 @@
     "Layer5": 28,
     "Layer6": 28,
     "Layer7": 28,
-    "Layer8": 30,
-    "Layer9": 40,
-    "Layer10": 52,
-    "Layer11": 53,
-    "Layer12": 54
+    "Layer8": 29,
+    "Layer9": 30,
+    "Layer10": 31,
+    "Layer11": 40,
+    "Layer12": 52,
+    "Layer13": 53,
+    "Layer14": 54
   },
   "hideEmoticon": false,
   "hideCosplay": true,
