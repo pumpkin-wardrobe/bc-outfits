@@ -1,0 +1,81 @@
+{
+  "type": "ShuangCustomAssets",
+  "version": 7,
+  "textures": [
+    {
+      "Alias": "Gemini_Generated_Image - 2026-12-28T093353.271",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E6%B5%8B%E8%AF%95/01_Gemini_Generated_Image_-_2026-12-28T093353.271_1798422392800.png",
+      "OffsetX": -375,
+      "OffsetY": -975,
+      "ScaleX": 100,
+      "ScaleY": 100,
+      "ScaleLocked": true,
+      "Rotation": 0,
+      "Visible": true,
+      "Opacity": 100,
+      "MirrorH": false,
+      "MirrorV": false,
+      "PoseSettings": {},
+      "RemoveBackground": false
+    },
+    {
+      "Alias": "Gemini_Generated_Image - 2026-12-28T093515.140",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E6%B5%8B%E8%AF%95/02_Gemini_Generated_Image_-_2026-12-28T093515.140_1798422392800.png",
+      "OffsetX": -375,
+      "OffsetY": -975,
+      "ScaleX": 100,
+      "ScaleY": 100,
+      "ScaleLocked": true,
+      "Rotation": 0,
+      "Visible": true,
+      "Opacity": 100,
+      "MirrorH": false,
+      "MirrorV": false,
+      "PoseSettings": {},
+      "RemoveBackground": false
+    },
+    {
+      "Alias": "Gemini_Generated_Image - 2026-12-28T093642.554",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E6%B5%8B%E8%AF%95/03_Gemini_Generated_Image_-_2026-12-28T093642.554_1798422392800.png",
+      "OffsetX": -375,
+      "OffsetY": -975,
+      "ScaleX": 100,
+      "ScaleY": 100,
+      "ScaleLocked": true,
+      "Rotation": 0,
+      "Visible": true,
+      "Opacity": 100,
+      "MirrorH": false,
+      "MirrorV": false,
+      "PoseSettings": {},
+      "RemoveBackground": false
+    }
+  ],
+  "overridePriority": {
+    "Layer1": 28,
+    "Layer2": 29,
+    "Layer3": 30
+  },
+  "hideEmoticon": false,
+  "hideCosplay": true,
+  "hideFacial": true,
+  "hideHead": true,
+  "hideBodyUpper": true,
+  "hideBodyLower": true,
+  "hideClothing": true,
+  "hideItems": false,
+  "hideOnlyWhenReady": false,
+  "hideOverrides": {
+    "HairFront": true,
+    "HairBack": true,
+    "新前发_Luzi": true,
+    "新后发_Luzi": true,
+    "额外头发_Luzi": true,
+    "新前发_Luzi_stack": true,
+    "新后发_Luzi_stack": true,
+    "Eyes": false,
+    "Eyes2": false,
+    "左眼_Luzi": false,
+    "右眼_Luzi": false
+  }
+}
