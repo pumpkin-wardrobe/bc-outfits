@@ -1,0 +1,35 @@
+{
+  "type": "ShuangCustomAssets",
+  "version": 7,
+  "textures": [
+    {
+      "Alias": "Gemini_Generated_Image - 2026-12-29T233838.093",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E9%98%BF%E9%9B%A8/01_Gemini_Generated_Image_-_2026-12-29T233838.093_h0459c6547218.png",
+      "OffsetX": -375,
+      "OffsetY": -975,
+      "ScaleX": 100,
+      "ScaleY": 100,
+      "ScaleLocked": true,
+      "Rotation": 0,
+      "Visible": true,
+      "Opacity": 100,
+      "MirrorH": false,
+      "MirrorV": false,
+      "PoseSettings": {},
+      "RemoveBackground": false
+    }
+  ],
+  "overridePriority": {
+    "Layer1": 28
+  },
+  "hideEmoticon": false,
+  "hideCosplay": false,
+  "hideFacial": false,
+  "hideHead": false,
+  "hideBodyUpper": false,
+  "hideBodyLower": false,
+  "hideClothing": false,
+  "hideItems": false,
+  "hideOnlyWhenReady": false,
+  "hideOverrides": {}
+}
