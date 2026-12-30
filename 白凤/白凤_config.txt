@@ -4774,13 +4774,21 @@
     "Layer13": 54
   },
   "hideEmoticon": false,
-  "hideCosplay": false,
-  "hideFacial": false,
-  "hideHead": false,
-  "hideBodyUpper": false,
-  "hideBodyLower": false,
-  "hideClothing": false,
+  "hideCosplay": true,
+  "hideFacial": true,
+  "hideHead": true,
+  "hideBodyUpper": true,
+  "hideBodyLower": true,
+  "hideClothing": true,
   "hideItems": false,
   "hideOnlyWhenReady": false,
-  "hideOverrides": {}
+  "hideOverrides": {
+    "HairFront": true,
+    "HairBack": true,
+    "新前发_Luzi": true,
+    "新后发_Luzi": true,
+    "额外头发_Luzi": true,
+    "新前发_Luzi_stack": true,
+    "新后发_Luzi_stack": true
+  }
 }
