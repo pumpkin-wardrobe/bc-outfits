@@ -3,8 +3,8 @@
   "version": 7,
   "textures": [
     {
-      "Alias": "Gemini_Generated_Image - 2026-12-30T224809.147",
-      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E4%B9%B3%E8%83%B6%E7%94%BB%E6%A1%86%E5%BA%8A/01_Gemini_Generated_Image_-_2026-12-30T224809.147_h8b0747c53d77.png",
+      "Alias": "bc_layers_1787648562222",
+      "TextureURL": "https://cdn.jsdelivr.net/gh/pumpkin-wardrobe/bc-outfits@main/%E4%B9%B3%E8%83%B6%E7%94%BB%E6%A1%86%E5%BA%8A/01_bc_layers_1787648562222_h2acdc8061ba0.png",
       "OffsetX": -375,
       "OffsetY": -975,
       "ScaleX": 100,
@@ -20,7 +20,7 @@
     }
   ],
   "overridePriority": {
-    "Layer1": 28
+    "Layer1": 12
   },
   "hideEmoticon": false,
   "hideCosplay": true,
